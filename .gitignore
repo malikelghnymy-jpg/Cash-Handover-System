@@ -1,0 +1,10 @@
+﻿*.class
+build/
+users.txt
+handovers.txt
+*.tmp
+*.temp
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
